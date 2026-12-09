@@ -1,0 +1,65 @@
+AROBI PROPRIETARY SOFTWARE LICENSE
+License Identifier: LicenseRef-Arobi-Proprietary
+Product: Cosmos Browser (1 Cm)
+Copyright (c) 2026 Arobi Technology Alliance, Inc. All rights reserved.
+
+NOTICE: THIS SOFTWARE IS PROPRIETARY AND CONFIDENTIAL TO AROBI TECHNOLOGY
+ALLIANCE, INC. ("AROBI"). IT IS NOT OPEN-SOURCE SOFTWARE. BY DOWNLOADING,
+INSTALLING, ACCESSING, OR USING COSMOS BROWSER ("THE SOFTWARE"), YOU AGREE
+TO BE BOUND BY THE TERMS OF THIS LICENSE.
+
+1. GRANT OF LICENSE
+Subject to your strict compliance with this License, Arobi grants you a
+limited, non-exclusive, non-transferable, non-sublicensable, revocable
+license to download, install, and execute the compiled binary distribution
+of the Software on devices you own or control for lawful personal, internal
+research, or commercial end-user web browsing.
+
+2. RESTRICTIONS
+Except as expressly authorized in writing by Arobi or required by applicable
+non-waivable law, you may NOT:
+  (a) redistribute, resell, rent, lease, sublicense, mirror, or host the
+      Software or any modified version thereof as a standalone download or
+      repackaged distribution without Arobi's prior written consent (package
+      managers and directories that reference official signed installers
+      hosted on https://downloads.aura-genesis.org without altering or
+      re-hosting the binary are permitted provided this License notice and
+      Arobi trademarks remain intact);
+  (b) reverse engineer, decompile, disassemble, or attempt to derive the
+      source code of the Software;
+  (c) remove, obscure, or alter any copyright, trademark (including "Cosmos",
+      "Arobi", "Ullumii", and the 1 Cm element mark), license, signature,
+      or provenance notice in the Software;
+  (d) strip, tamper with, or bypass the Software's cryptographic update
+      verification, local effect governance gateway, or security controls.
+
+3. OWNERSHIP & INTELLECTUAL PROPERTY
+The Software is licensed, not sold. Arobi and its licensors retain all
+right, title, and interest in and to the Software, including all copyrights,
+patents, trade secrets, trademarks, and other intellectual property rights.
+
+4. SIGNED UPDATES & PRIVACY
+The Software includes a built-in update mechanism that verifies DSSE v1
+Ed25519 cryptographic signatures and SHA-256 integrity digests exclusively
+against official manifests published at https://downloads.aura-genesis.org.
+Cosmos Browser ships with out-of-the-box privacy protections enabled by
+default and does not sell user browsing data.
+
+5. THIRD-PARTY COMPONENTS
+The Software incorporates third-party open-source runtime libraries (such as
+Rust crates, Tauri, React, and system WebView2) subject to their respective
+licenses. Those third-party notices do not grant open-source rights to the
+Arobi proprietary code, branding, governance modules, or installer.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+AROBI OR ITS AFFILIATES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION WITH
+THE USE OR INABILITY TO USE THE SOFTWARE.
+
+7. CONTACT
+Arobi Technology Alliance, Inc.
+https://aura-genesis.org
+legal@aura-genesis.org

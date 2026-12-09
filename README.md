@@ -1,0 +1,65 @@
+<p align="center">
+  <a href="https://aura-genesis.org/cosmos"><img src="https://aura-genesis.org/og/cosmos.svg" alt="Cosmos Browser by Arobi" width="760"></a>
+</p>
+
+# Cosmos Browser (1 Cm)
+
+**A private, fast browser by Arobi.** Trackers blocked before they load. Your Chrome extensions still work. Every
+update signed and checked.
+
+- **Download for Windows (x64):** [Cosmos_0.3.1_x64-setup.exe](https://downloads.aura-genesis.org/cosmos-browser/0.3.1/Cosmos_0.3.1_x64-setup.exe)
+  (also attached to the [0.3.1 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.1) here)
+- **Product page:** https://aura-genesis.org/cosmos
+- **Also in your Ullumii workspace:** Cosmos runs inside Ullumii Cloud with its own Privacy Shield, for research.
+
+## What it does
+
+- **Privacy Shield, on before your first page.** Trackers are blocked before they load.
+- **Your Chrome extensions still work.**
+- **Dangerous addresses never load.** Local files, scripts, cloud-metadata and private-network addresses are refused
+  when a page tries to send you there. A sign-in that returns to an app on your computer asks you first.
+- **Pages stay in their lane.** Websites run apart from the browser itself and cannot reach its controls. If an AI
+  agent wants to click or type for you, you approve each action once, and Cosmos keeps a record.
+- **Every update is signed by Arobi and checked in the app before it installs.**
+
+## Install
+
+Windows 10 or 11, x64. The installer is per-user: no administrator rights needed.
+
+1. Download `Cosmos_0.3.1_x64-setup.exe` from the link above or from this repository's release.
+2. Check it (optional but recommended): its SHA-256 is
+   `638170d6fa728f9606a8e3d5beac27bc267a248588d2c9bfe92ac9a0bd87ccb8`.
+   In PowerShell: `Get-FileHash .\Cosmos_0.3.1_x64-setup.exe -Algorithm SHA256`.
+3. Run it.
+
+**About the Windows notice.** Updates are signed with Arobi's key and checked in the app. Windows Authenticode
+code-signing for the installer is not in place yet, so Windows SmartScreen may ask you to confirm the first run.
+
+## Verify a release
+
+Each release ships with:
+
+- `SHA256SUMS`: the SHA-256 of every file in the release.
+- `manifest-stable.json`: a signed release manifest (DSSE v1, Ed25519). Its payload names the version, the file,
+  its size and its SHA-256; its signature is by the key `cosmos-browser:1bdc6d20171ba490`. The same manifest is served
+  at https://downloads.aura-genesis.org/cosmos-browser/latest.json, and Cosmos checks it before any update.
+
+## What's new in 0.3.1
+
+The side panel's tabs fit the panel again, and its close button is back. Only the chosen tab shows its name; the
+others show their icon.
+
+## Security testing
+
+Cosmos is tested with **Crucible**, Arobi's security campaign tool. On 2026-12-09 its campaign on 0.3.1 (the real
+executable, the signed update feed, the download store and the hosted Cosmos service) passed **15 of 15 checks**,
+none critical or high failing. The checks and the campaign's tamper-evident chain head are in
+[CRUCIBLE-0.3.1.md](CRUCIBLE-0.3.1.md). More: https://aura-genesis.org/proof/crucible.
+
+## Licence
+
+Cosmos Browser is proprietary software: free to download and use under the
+[Arobi Proprietary License](https://aura-genesis.org/cosmos/license) (also in [LICENSE](LICENSE)). It is not
+open-source; this repository hosts releases and documentation, not the source code.
+
+(c) 2026 Arobi Technology Alliance, Inc. All rights reserved.
