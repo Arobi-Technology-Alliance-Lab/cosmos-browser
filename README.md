@@ -7,8 +7,8 @@
 **A private, fast browser by Arobi.** Trackers blocked before they load. Your Chrome extensions still work. Every
 update signed and checked.
 
-- **Download for Windows (x64):** [Cosmos_0.3.1_x64-setup.exe](https://downloads.aura-genesis.org/cosmos-browser/0.3.1/Cosmos_0.3.1_x64-setup.exe)
-  (also attached to the [0.3.1 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.1) here)
+- **Download for Windows (x64):** [Cosmos_0.3.2_x64-setup.exe](https://downloads.aura-genesis.org/cosmos-browser/0.3.2/Cosmos_0.3.2_x64-setup.exe)
+  (also attached to the [0.3.2 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.2) here)
 - **Product page:** https://aura-genesis.org/cosmos
 - **Also in your Ullumii workspace:** Cosmos runs inside Ullumii Cloud with its own Privacy Shield, for research.
 
@@ -26,10 +26,11 @@ update signed and checked.
 
 Windows 10 or 11, x64. The installer is per-user: no administrator rights needed.
 
-1. Download `Cosmos_0.3.1_x64-setup.exe` from the link above or from this repository's release.
+1. Download `Cosmos_0.3.2_x64-setup.exe` from the link above or from this repository's release.
 2. Check it (optional but recommended): its SHA-256 is
-   `638170d6fa728f9606a8e3d5beac27bc267a248588d2c9bfe92ac9a0bd87ccb8`.
-   In PowerShell: `Get-FileHash .\Cosmos_0.3.1_x64-setup.exe -Algorithm SHA256`.
+   `19aca8aeb21f5c66a8c13bd77386bc18bc93dfb7f2ca5fbf54c437414fa3e07d`.
+   In PowerShell: `Get-FileHash .\Cosmos_0.3.2_x64-setup.exe -Algorithm SHA256`.
+   Once the gno.land record below is live, the same hash can also be checked there.
 3. Run it.
 
 **About the Windows notice.** Updates are signed with Arobi's key and checked in the app. Windows Authenticode
@@ -44,17 +45,27 @@ Each release ships with:
   its size and its SHA-256; its signature is by the key `cosmos-browser:1bdc6d20171ba490`. The same manifest is served
   at https://downloads.aura-genesis.org/cosmos-browser/latest.json, and Cosmos checks it before any update.
 
-## What's new in 0.3.1
+## Release record on gno.land
 
-The side panel's tabs fit the panel again, and its close button is back. Only the chosen tab shows its name; the
-others show their icon.
+Cosmos records each release in a gno.land realm, `r/arobi/cosmos` (source in [gno.land/r/arobi/cosmos](gno.land/r/arobi/cosmos)):
+its version, platform, size, SHA-256 and the fingerprint of the key that signs the update feed. A recorded hash can
+never be changed; a bad release can only be revoked, with a reason. Its `verify/<version>/<platform>/<sha256>` page, or
+`Verify(version, platform, sha256)`, answers `VERIFIED` only for the published installer. The realm holds no money. It
+is part of Cosmos's [Gnome Tavern submission](HACKATHON_SUBMISSION.md).
+
+## What's new in 0.3.2
+
+The Arobi Wallet and Adena (the gno.land wallet) come with Cosmos, ready on first start, and the Extensions page shows
+each extension's own icon.
 
 ## Security testing
 
 Cosmos is tested with **Crucible**, Arobi's security campaign tool. On 2026-12-09 its campaign on 0.3.1 (the real
 executable, the signed update feed, the download store and the hosted Cosmos service) passed **15 of 15 checks**,
-none critical or high failing. The checks and the campaign's tamper-evident chain head are in
-[CRUCIBLE-0.3.1.md](CRUCIBLE-0.3.1.md). More: https://aura-genesis.org/proof/crucible.
+none critical or high failing ([CRUCIBLE-0.3.1.md](CRUCIBLE-0.3.1.md)). On 2026-12-10 the campaign on 0.3.2 passed
+13 of 15: the two runtime checks could not start their own Cosmos window because Cosmos was already open on the test
+computer, and the code they test is unchanged since 0.3.1 ([CRUCIBLE-0.3.2.md](CRUCIBLE-0.3.2.md)). More:
+https://aura-genesis.org/proof/crucible.
 
 ## Licence
 
