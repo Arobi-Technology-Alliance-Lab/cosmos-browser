@@ -30,7 +30,7 @@ Windows 10 or 11, x64. The installer is per-user: no administrator rights needed
 2. Check it (optional but recommended): its SHA-256 is
    `19aca8aeb21f5c66a8c13bd77386bc18bc93dfb7f2ca5fbf54c437414fa3e07d`.
    In PowerShell: `Get-FileHash .\Cosmos_0.3.2_x64-setup.exe -Algorithm SHA256`.
-   Once the gno.land record below is live, the same hash can also be checked there.
+   The same hash is recorded on gno.land: [verify it there](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.2/windows-x64/19aca8aeb21f5c66a8c13bd77386bc18bc93dfb7f2ca5fbf54c437414fa3e07d).
 3. Run it.
 
 **About the Windows notice.** Updates are signed with Arobi's key and checked in the app. Windows Authenticode

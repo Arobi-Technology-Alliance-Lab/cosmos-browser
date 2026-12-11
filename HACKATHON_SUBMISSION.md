@@ -38,7 +38,7 @@ below, whose source is also public on-chain.
 
 | Network | Realm | Status |
 | --- | --- | --- |
-| Onyx testnet (`onyx-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v1` | to be deployed with `scripts/deploy-gno.sh` |
+| Onyx testnet (`onyx-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | live since 2026-12-11 (block 1,793,198): [gnoweb](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3), [verify 0.3.2](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.2/windows-x64/19aca8aeb21f5c66a8c13bd77386bc18bc93dfb7f2ca5fbf54c437414fa3e07d) |
 | Mainnet (`gnoland-1`) | the same path on mainnet | after the onyx check, from the same deployer key |
 
 ## Run the tests
