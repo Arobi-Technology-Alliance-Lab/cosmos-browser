@@ -28,7 +28,7 @@ below, whose source is also public on-chain.
 ## Try it
 
 - **Download Cosmos for Windows x64 (0.3.4):** [Cosmos_0.3.4_x64-setup.exe](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/Cosmos_0.3.4_x64-setup.exe)
-  (4,051,511 bytes, SHA-256 `de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a`, also on [downloads.aura-genesis.org](https://downloads.aura-genesis.org/cosmos-browser/0.3.4/Cosmos_0.3.4_x64-setup.exe) once the catalog deploy completes).
+  (4,051,511 bytes, SHA-256 `de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a`, also on [downloads.aura-genesis.org](https://downloads.aura-genesis.org/cosmos-browser/0.3.4/Cosmos_0.3.4_x64-setup.exe) — live, HTTP 200 verified on Worker `83a42bdb`).
   See the [v0.3.4 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.4).
   Windows Authenticode signing is not bought yet, so SmartScreen may ask once; every update is signed by Arobi and
   checked in the app before it installs.
