@@ -7,8 +7,8 @@
 **A private, fast browser by Arobi.** Trackers blocked before they load. Your Chrome extensions still work. Every
 update signed and checked.
 
-- **Download for Windows (x64, 0.3.4):** [Cosmos_0.3.4_x64-setup.exe](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/Cosmos_0.3.4_x64-setup.exe)
-  (see [v0.3.4 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.4) & [demo video](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/cosmos-gno-demo.mp4))
+- **Download for Windows (x64, 0.3.5):** [Cosmos_0.3.5_x64-setup.exe](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.5/Cosmos_0.3.5_x64-setup.exe)
+  (see the [v0.3.5 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.5) and the [demo video](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/cosmos-gno-demo.mp4), recorded on 0.3.4)
 - **Product page:** https://aura-genesis.org/cosmos
 - **Also in your Ullumii workspace:** Cosmos runs inside Ullumii Cloud with its own Privacy Shield, for research.
 
@@ -26,11 +26,11 @@ update signed and checked.
 
 Windows 10 or 11, x64. The installer is per-user: no administrator rights needed.
 
-1. Download `Cosmos_0.3.4_x64-setup.exe` from the link above or from this repository's release.
+1. Download `Cosmos_0.3.5_x64-setup.exe` from the link above or from this repository's release.
 2. Check it (optional but recommended): its SHA-256 is
-   `de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a`.
-   In PowerShell: `Get-FileHash .\Cosmos_0.3.4_x64-setup.exe -Algorithm SHA256`.
-   The same hash is recorded on gno.land: [verify it there](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.4/windows-x64/de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a).
+   `24162b5bfe031deb099c60192de8667cd1ee66477c9f20e5d7e33a7c4e0d0755`.
+   In PowerShell: `Get-FileHash .\Cosmos_0.3.5_x64-setup.exe -Algorithm SHA256`.
+   The same hash is recorded on gno.land mainnet: [verify it there](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.5/windows-x64/24162b5bfe031deb099c60192de8667cd1ee66477c9f20e5d7e33a7c4e0d0755).
 3. Run it.
 
 **About the Windows notice.** Updates are signed with Arobi's key and checked in the app. Windows Authenticode
@@ -53,11 +53,17 @@ never be changed; a bad release can only be revoked, with a reason. Its `verify/
 `Verify(version, platform, sha256)`, answers `VERIFIED` only for the published installer. The realm holds no money. It
 is part of Cosmos's [Gnome Tavern submission](HACKATHON_SUBMISSION.md).
 
-## What's new in 0.3.4
+## What's new in 0.3.5
 
-- **In-window DevTools** and **fixed two-factor / QR sign-ins** (Adena popups, GitHub, and X auth flows).
-- **0.3.4 recorded on `onyx-1`** at block `1,811,602` (`r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3`) alongside the recorded verification demo.
-- **0.3.2 baseline preserved**: Arobi Wallet + Adena built in on first start, CRX3 verification, and per-extension icons.
+- **Adena opens and stays open.** Wallet extensions built for Chrome's side panel now open their side panel page in
+  Cosmos, and an extension's own setup pages open in its pane instead of closing it.
+- **At most three sign-in popups at once.** A page cannot bury you in windows, and a popup's new tab goes through
+  Privacy Shield like any other page.
+- **0.3.5 recorded on gno.land mainnet** (`gnoland-1`) at block `2,304,285`, in
+  [`r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3`](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3), and on `onyx-1` at block `1,878,162`.
+
+Earlier: 0.3.4 added DevTools inside the window and fixed two-factor and QR sign-ins (Adena popups, GitHub and X);
+0.3.2 brought the Arobi Wallet and Adena on first start, CRX3 verification and per-extension icons.
 
 ## Security testing
 

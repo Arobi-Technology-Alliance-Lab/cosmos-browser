@@ -9,11 +9,12 @@ below, whose source is also public on-chain.
 
 ## What we built for Gnome Tavern
 
-1. **Adena comes with Cosmos (0.3.4).** The Adena wallet and the Arobi Wallet are ready on a profile's first start.
-   Adena is installed from the Chrome Web Store, and Cosmos checks the CRX3 package before it installs. Cosmos 0.3.4
-   also adds DevTools in the browser window, fixes two-factor and QR sign-ins (so Adena popups, GitHub, and X flows work
-   cleanly), and ships an automatic update pipeline backed by DSSE Ed25519 manifests. gno.land dApps open and sign in
-   Cosmos without the user installing anything else.
+1. **Adena comes with Cosmos (0.3.5).** The Adena wallet and the Arobi Wallet are ready on a profile's first start.
+   Adena is installed from the Chrome Web Store, and Cosmos checks the CRX3 package before it installs. In 0.3.5 Adena
+   opens and stays open: an extension built for Chrome's side panel opens its side panel page in Cosmos, and its own
+   setup pages open in its pane instead of closing it. Cosmos also has DevTools in the browser window, two-factor and
+   QR sign-ins that work (Adena popups, GitHub and X), and automatic updates checked against DSSE Ed25519 manifests.
+   gno.land dApps open and sign in Cosmos without the user installing anything else.
 2. **`r/arobi/cosmos`, a release registry on gno.land** ([source](gno.land/r/arobi/cosmos), tests included):
    - The operator records each release once: version, platform, installer size, SHA-256, HTTPS download address, and
      the fingerprint of the key that signs the update feed.
@@ -27,22 +28,23 @@ below, whose source is also public on-chain.
 
 ## Try it
 
-- **Download Cosmos for Windows x64 (0.3.4):** [Cosmos_0.3.4_x64-setup.exe](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/Cosmos_0.3.4_x64-setup.exe)
-  (4,051,511 bytes, SHA-256 `de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a`, also on [downloads.aura-genesis.org](https://downloads.aura-genesis.org/cosmos-browser/0.3.4/Cosmos_0.3.4_x64-setup.exe) — live, HTTP 200 verified on Worker `83a42bdb`).
-  See the [v0.3.4 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.4).
+- **Download Cosmos for Windows x64 (0.3.5):** [Cosmos_0.3.5_x64-setup.exe](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.5/Cosmos_0.3.5_x64-setup.exe)
+  (4,061,033 bytes, SHA-256 `24162b5bfe031deb099c60192de8667cd1ee66477c9f20e5d7e33a7c4e0d0755`, also on [downloads.aura-genesis.org](https://downloads.aura-genesis.org/cosmos-browser/0.3.5/Cosmos_0.3.5_x64-setup.exe); both
+  copies were downloaded and hashed on 2026-12-15, and both match).
+  See the [v0.3.5 release](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/tag/v0.3.5).
   Windows Authenticode signing is not bought yet, so SmartScreen may ask once; every update is signed by Arobi and
   checked in the app before it installs.
-- **Check it on gno.land:** compute the file's SHA-256 (`certutil -hashfile Cosmos_0.3.4_x64-setup.exe SHA256`) and open
-  the realm's [verify/0.3.4/windows-x64/... page](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.4/windows-x64/de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a) (`VERIFIED` live).
-- **Watch the recorded demo:** [cosmos-gno-demo.mp4](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/cosmos-gno-demo.mp4) (Cosmos Browser verifying its own release hash against `r/arobi/cosmos` on `onyx-1` and launching the curated dApps).
+- **Check it on gno.land mainnet:** compute the file's SHA-256 (`certutil -hashfile Cosmos_0.3.5_x64-setup.exe SHA256`) and open
+  the realm's [verify/0.3.5/windows-x64/... page](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.5/windows-x64/24162b5bfe031deb099c60192de8667cd1ee66477c9f20e5d7e33a7c4e0d0755) (`VERIFIED`; any other hash answers `MISMATCH`).
+- **Watch the recorded demo:** [cosmos-gno-demo.mp4](https://github.com/Arobi-Technology-Alliance-Lab/cosmos-browser/releases/download/v0.3.4/cosmos-gno-demo.mp4) (recorded on 0.3.4: Cosmos Browser verifying its own release hash against `r/arobi/cosmos` on `onyx-1` and launching the curated dApps).
 - **Product page:** https://aura-genesis.org/cosmos
 
 ## On-chain
 
 | Network | Realm | Status |
 | --- | --- | --- |
-| Onyx testnet (`onyx-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | live (published `0.3.2` at block `1,793,198` on 2026-12-11; published `0.3.4` at block `1,811,602`, tx `rOZVFGbePAlEZOoy9PoMUaJh6lzbq3ldnr3PcBsFiK4=` on 2026-12-12): [gnoweb](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3), [verify 0.3.4](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.4/windows-x64/de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a) |
-| Mainnet (`gnoland-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | deployed 2026-12-15 at block `2,295,331`, tx `2Dj9GEeP3BX04/BQKryK6icBGiiKHrjUByt8uz4j3H8=`, from the same deployer key; in GPAS review, then live at [gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3) |
+| Onyx testnet (`onyx-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | live (published `0.3.2` at block `1,793,198` on 2026-12-11; `0.3.4` at block `1,811,602`, tx `rOZVFGbePAlEZOoy9PoMUaJh6lzbq3ldnr3PcBsFiK4=`, on 2026-12-12; `0.3.5` at block `1,878,162`, tx `10IxCp3IK7rt5vPwmV/pWCoMxJHkqHKxaEyXDacNZ64=`, on 2026-12-15): [gnoweb](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3), [verify 0.3.5](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.5/windows-x64/24162b5bfe031deb099c60192de8667cd1ee66477c9f20e5d7e33a7c4e0d0755) |
+| Mainnet (`gnoland-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | **live**: deployed from the same key on 2026-12-15 at block `2,297,571` (tx `8TY6ejAZDW+89thhWBSKNV517soLLthgf6hozBB/W5k=`; a first submission at block `2,295,331` declared too small a storage deposit and was replaced), passed gno.land's package review (GPAS) the same day, and holds Cosmos `0.3.5`, published at block `2,304,285` (tx `mUMSYGJjHRbth4JDvsNwBWVVR4i6IXVlgkVxO6MvCR4=`): [gnoweb](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3), [all releases](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:releases), [verify 0.3.5](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.5/windows-x64/24162b5bfe031deb099c60192de8667cd1ee66477c9f20e5d7e33a7c4e0d0755) |
 
 ## Run the tests
 
