@@ -42,7 +42,7 @@ below, whose source is also public on-chain.
 | Network | Realm | Status |
 | --- | --- | --- |
 | Onyx testnet (`onyx-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | live (published `0.3.2` at block `1,793,198` on 2026-12-11; published `0.3.4` at block `1,811,602`, tx `rOZVFGbePAlEZOoy9PoMUaJh6lzbq3ldnr3PcBsFiK4=` on 2026-12-12): [gnoweb](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3), [verify 0.3.4](https://onyx.testnets.gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3:verify/0.3.4/windows-x64/de34eaf74ebd076d35a49959c8058edebb86160df6575f4856ce9cf69b37cd3a) |
-| Mainnet (`gnoland-1`) | the same path on mainnet | after the onyx check, from the same deployer key |
+| Mainnet (`gnoland-1`) | `gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3` | deployed 2026-12-15 at block `2,295,331`, tx `2Dj9GEeP3BX04/BQKryK6icBGiiKHrjUByt8uz4j3H8=`, from the same deployer key; in GPAS review, then live at [gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3](https://gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/cosmos/v3) |
 
 ## Run the tests
 
